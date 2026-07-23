@@ -73,6 +73,12 @@ Você pode contribuir com:
 
 Antes de contribuir, leia [CONTRIBUTING.md](CONTRIBUTING.md) e [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
+## Colaborações Externas
+
+A K0Sec também contribui com projetos e comunidades educacionais externas.
+
+- [Contribuição ao CodingPedia — trilha introdutória de cibersegurança](colaboracoes/2026-07-codingpedia.md)
+
 ## Como Propor Eventos
 
 Use o template de issue **Event proposal** e descreva:
